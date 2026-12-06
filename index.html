@@ -1,520 +1,224 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f5ef">
-  <meta name="description" content="Итоги встречи с Еленой: образовательные проекты, работа с предпринимателями, развитие детей и педагогов, продвижение центра.">
-  <title>Елена — итоги встречи и возможные направления</title>
-  <style>
-    :root{
-      --paper:#f8f5ef;--surface:#fffefa;--ink:#252a2b;--muted:#687174;
-      --line:rgba(37,42,43,.12);--coral:#df765f;--coral-soft:#f9e3da;
-      --teal:#276e69;--teal-soft:#e0efea;--lilac:#ebe7f8;--yellow:#f6edcf;
-      --blue:#e4edf5;--shadow:0 18px 55px rgba(58,48,38,.07);--r:24px;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:95px}
-    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    .top{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:15px}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:760;letter-spacing:-.04em}
-    .mark{width:34px;height:34px;display:grid;place-items:center;background:var(--coral);color:white;border-radius:12px;transform:rotate(-7deg);font-weight:800}
-    .top small{color:var(--muted);font-size:11px;letter-spacing:.13em;text-transform:uppercase}
-    .nav{position:sticky;top:0;z-index:20;background:rgba(248,245,239,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .nav-in{display:flex;gap:7px;overflow-x:auto;padding:10px 0;scrollbar-width:thin}
-    .nav a{white-space:nowrap;font-size:12px;color:#596366;padding:7px 11px;border-radius:99px;background:rgba(255,255,255,.55)}
-    .nav a:hover{background:var(--teal-soft);color:var(--teal)}
-    .hero{margin:26px auto 0;background:var(--surface);border:1px solid var(--line);border-radius:34px;box-shadow:var(--shadow);padding:clamp(30px,6vw,72px);position:relative;overflow:hidden}
-    .hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:var(--coral-soft);right:-120px;top:-160px}
-    .hero:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:var(--lilac);right:120px;bottom:-170px}
-    .hero-content{position:relative;z-index:1;max-width:760px}
-    .eyebrow,.kicker{font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
-    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.075em;margin:19px 0 20px;max-width:780px}
-    h1 span{color:var(--coral)}
-    .lead{max-width:700px;font-size:clamp(17px,2vw,20px);color:#535d60;line-height:1.65}
-    .meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:27px}
-    .pill{font-size:11px;font-weight:650;padding:8px 13px;border-radius:99px;background:#f0eee8;color:#596366}
-    .notice{margin-top:22px;max-width:690px;color:var(--muted);font-size:13px;border-left:3px solid var(--coral);padding-left:14px}
-    section{padding:76px 0 0}
-    .head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}
-    .head h2{font-size:clamp(29px,4.2vw,45px);line-height:1.1;letter-spacing:-.06em;margin:8px 0 0}
-    .head p{max-width:380px;color:var(--muted);font-size:14px;margin:0}
-    h3{letter-spacing:-.03em;line-height:1.25;margin:0 0 9px;font-size:20px}
-    h4{margin:0 0 7px;font-size:15px;letter-spacing:-.02em}
-    p{margin:0 0 12px}
-    .muted{color:var(--muted)}
-    .small{font-size:13px}
-    .grid{display:grid;gap:14px}
-    .grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
-    .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:23px;min-width:0}
-    .card.soft-coral{background:var(--coral-soft);border-color:transparent}
-    .card.soft-teal{background:var(--teal-soft);border-color:transparent}
-    .card.soft-lilac{background:var(--lilac);border-color:transparent}
-    .card.soft-yellow{background:var(--yellow);border-color:transparent}
-    .num{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--teal);margin-bottom:13px}
-    .tag{display:inline-block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:750;padding:5px 9px;border-radius:99px;background:rgba(39,110,105,.1);color:var(--teal);margin-bottom:12px}
-    .callout{border-radius:var(--r);background:#262d2e;color:#f6f4ee;padding:clamp(24px,4vw,38px)}
-    .callout .kicker{color:#abd2c8}
-    .callout h2{font-size:clamp(27px,4vw,40px);line-height:1.12;letter-spacing:-.055em;margin:12px 0}
-    .callout p{color:#d0d6d3;max-width:780px}
-    .list{padding-left:19px;margin:9px 0 0}
-    .list li{padding-left:4px;margin:5px 0}
-    .question-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:13px}
-    .question{background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.5}
-    .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:flow}
-    .flow-item{counter-increment:flow;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
-    .flow-item:before{content:"0" counter(flow);display:block;font-size:11px;font-weight:800;color:var(--coral);margin-bottom:15px;letter-spacing:.12em}
-    .flow-item strong{display:block;font-size:15px;margin-bottom:6px}
-    .flow-item p{font-size:12px;color:var(--muted);margin:0}
-    .timeline{border-left:2px solid #d9c9bd;margin:8px 0 0 9px;padding-left:22px}
-    .timeline-item{position:relative;padding:0 0 22px}
-    .timeline-item:before{content:"";position:absolute;left:-29px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--coral);border:3px solid var(--paper)}
-    .timeline-item:last-child{padding-bottom:0}
-    .table-like{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface)}
-    .table-like>div{padding:17px 19px;border-bottom:1px solid var(--line)}
-    .table-like>div:nth-child(odd){border-right:1px solid var(--line)}
-    .table-like>div:nth-last-child(-n+2){border-bottom:0}
-    .table-like strong{display:block;margin-bottom:4px}
-    .table-like p{font-size:13px;color:var(--muted);margin:0}
-    details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 17px}
-    details+details{margin-top:9px}
-    summary{cursor:pointer;list-style:none;padding:15px 28px 15px 0;position:relative;font-size:14px;font-weight:700}
-    summary::-webkit-details-marker{display:none}
-    summary:after{content:"+";position:absolute;right:2px;top:12px;font-size:21px;color:var(--coral);font-weight:400}
-    details[open] summary:after{content:"−"}
-    details .detail-body{padding:0 0 16px;color:#505b5e;font-size:13px}
-    .route{display:flex;flex-direction:column;gap:12px}
-    .route-card{padding:22px;border-radius:20px;border:1px solid var(--line);background:var(--surface)}
-    .route-card .route-no{font-size:11px;color:var(--coral);font-weight:800;letter-spacing:.12em}
-    .route-card h3{margin:8px 0}
-    .route-card p{font-size:13px;color:var(--muted)}
-    .route-card ul{font-size:13px;color:#505b5e;padding-left:18px;margin:8px 0 0}
-    .route-card.recommend{border-color:rgba(39,110,105,.35);background:var(--teal-soft)}
-    .footbox{margin-top:20px;border-radius:22px;background:#efe9df;padding:25px}
-    .prompt{background:#262d2e;color:#f5f4ee;padding:18px;border-radius:16px;font-size:13px;line-height:1.6;white-space:pre-wrap}
-    .button{border:0;background:var(--coral);color:white;border-radius:99px;padding:11px 16px;font-size:12px;font-weight:750;cursor:pointer;margin-top:12px}
-    .button:hover{filter:brightness(.96)}
-    .footer{margin-top:72px;border-top:1px solid var(--line);padding:22px 0 35px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:11px}
-    @media(max-width:820px){.grid.three{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.head{display:block}.head p{margin-top:12px}}
-    @media(max-width:560px){.wrap{width:calc(100% - 26px)}.hero{border-radius:25px;padding:30px 24px;margin-top:15px}.hero:before{right:-220px}.hero:after{right:5px}.top small{font-size:9px}.nav-in{gap:5px}.nav a{font-size:11px;padding:7px 9px}section{padding-top:57px}.grid.two,.grid.three{grid-template-columns:1fr}.question-list{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.card{padding:19px}.table-like{grid-template-columns:1fr}.table-like>div{border-right:0!important;border-bottom:1px solid var(--line)!important}.table-like>div:last-child{border-bottom:0!important}.footer{flex-direction:column}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf7f1">
+<title>Елена — итоги нашей встречи</title>
+<style>
+:root{
+  --paper:#faf7f1;--white:#fffefa;--ink:#263330;--muted:#66716d;
+  --line:#e8e2d8;--coral:#d96f5b;--coral-pale:#f8e9e3;
+  --teal:#286e68;--teal-pale:#e8f1ed;--gold:#e9b65b;
+  --serif:Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:var(--teal);text-underline-offset:3px}
+.page{width:min(900px,100% - 40px);margin:0 auto}
+header{padding:58px 0 42px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--coral);font-weight:750}
+h1,h2,h3,p{margin-top:0}
+h1{font:clamp(38px,7vw,62px)/1.08 var(--serif);font-weight:500;letter-spacing:-.035em;margin:18px 0}
+.lead{font-size:21px;line-height:1.55;max-width:760px;color:#45524d}
+.meta{font-size:14px;color:var(--muted);margin:22px 0 0}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;padding:17px 0;border-bottom:1px solid var(--line);font-size:14px}
+nav a{text-decoration:none;border-bottom:1px solid #b9cbc4}
+section{padding:42px 0;border-bottom:1px solid var(--line);scroll-margin-top:20px}
+.section-no{font-size:13px;font-weight:750;color:var(--coral);letter-spacing:.08em}
+h2{font:clamp(29px,4.6vw,39px)/1.2 var(--serif);font-weight:500;letter-spacing:-.02em;margin:8px 0 20px}
+h3{font-size:21px;line-height:1.35;margin:26px 0 8px}
+p{margin-bottom:14px}
+.muted{color:var(--muted)}
+.intro-questions{margin:26px 0 0;padding:22px 25px;background:var(--white);border-left:4px solid var(--coral);border-radius:0 12px 12px 0}
+.intro-questions p:last-child{margin-bottom:0}
+.simple-list{padding-left:23px;margin:12px 0 20px}
+.simple-list li{padding:3px 0 3px 5px}
+.note{padding:18px 22px;background:var(--teal-pale);border-radius:12px;margin:20px 0}
+.note strong{color:var(--teal)}
+.soft{padding:18px 22px;background:var(--coral-pale);border-radius:12px;margin:20px 0}
+.steps{counter-reset:step;list-style:none;padding:0;margin:20px 0}
+.steps li{counter-increment:step;position:relative;padding:0 0 18px 48px;margin:0 0 18px;border-bottom:1px solid var(--line)}
+.steps li:last-child{border:0;margin-bottom:0}
+.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:31px;height:31px;border-radius:50%;background:var(--teal-pale);color:var(--teal);font-weight:750;text-align:center;line-height:31px;font-size:15px}
+.two-paths{margin:18px 0}
+.path{padding:17px 0;border-top:1px solid var(--line)}
+.path h3{margin:0 0 6px}
+.small-heading{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:8px}
+footer{padding:38px 0 60px}
+.footer-title{font:29px/1.2 var(--serif);margin-bottom:12px}
+.email-example{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-top:18px}
+.email-example p:last-child{margin-bottom:0}
+@media(max-width:600px){
+ body{font-size:17px;line-height:1.62}
+ .page{width:min(100% - 30px,900px)}
+ header{padding:38px 0 30px}
+ .lead{font-size:19px}
+ nav{gap:9px 15px}
+ section{padding:32px 0}
+ .intro-questions,.note,.soft{padding:17px}
+}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="top">
-      <a class="brand" href="#top"><span class="mark">t</span><span>TAGIR ThinkTech</span></a>
-      <small>Итоги разговора · Елена</small>
-    </header>
+<div class="page">
+<header>
+  <div class="eyebrow">После нашей встречи</div>
+  <h1>Елена, я собрал главное, о чём мы говорили</h1>
+  <p class="lead">Мы обсудили несколько направлений. Я записал ваши вопросы, рассказал, как подхожу к работе с детьми и предпринимателями, и увидел две задачи, которые особенно важны для вашего центра.</p>
+  <p class="meta">Это не коммерческое предложение и не план, который нужно срочно утверждать. Это понятное продолжение нашего разговора — чтобы можно было спокойно вернуться к каждой теме.</p>
+</header>
+
+<nav aria-label="Разделы страницы">
+  <a href="#meeting">О чём говорили</a>
+  <a href="#teens">Подростки</a>
+  <a href="#business">Предприниматели</a>
+  <a href="#center">Задачи центра</a>
+  <a href="#method">Дети и педагоги</a>
+  <a href="#next">Как продолжить</a>
+</nav>
+
+<main>
+<section id="meeting">
+  <div class="section-no">01 · КРАТКО О ВСТРЕЧЕ</div>
+  <h2>Две задачи вашего центра</h2>
+  <p>В разговоре мы затронули много тем, но я особенно отметил два вопроса, которые вы сформулировали сами.</p>
+  <div class="intro-questions">
+    <p><strong>Первая задача — привлечение учеников.</strong><br>Как сделать так, чтобы родители в Пушкино находили именно ваш центр, видели его настоящую жизнь и понимали, чем он отличается от других?</p>
+    <p><strong>Вторая задача — качество обучения.</strong><br>Как понять, что ребёнок действительно получает от занятий, как меняется его работа и как оценивать работу преподавателей?</p>
   </div>
-  <nav class="nav" aria-label="Навигация по странице">
-    <div class="wrap nav-in">
-      <a href="#summary">О чём говорили</a>
-      <a href="#teenagers">Подростки</a>
-      <a href="#business">Предприниматели</a>
-      <a href="#elena-case">Задачи Елены</a>
-      <a href="#method">Дети и педагоги</a>
-      <a href="#paths">Как двигаться дальше</a>
-      <a href="#contact">Связь</a>
+  <p>Мы также говорили о трёх направлениях, в которых я предлагаю работать: обучение подростков через собственные проекты, помощь предпринимателям с ИИ и отдельная мастерская для детей. Ниже я объясню их простыми словами.</p>
+</section>
+
+<section id="teens">
+  <div class="section-no">02 · НАПРАВЛЕНИЕ ПЕРВОЕ</div>
+  <h2>Подростки: от собственного интереса к своему проекту</h2>
+  <p>Я предлагаю подросткам не просто изучать очередную программу или нейросеть. Мы начинаем с того, что интересно самому ребёнку: что он хотел бы придумать, изменить, сделать или проверить.</p>
+  <p>Моя задача — помочь ему превратить это желание в понятную задачу, продумать решение и постепенно создать собственный проект. Для этого он учится задавать вопросы, формулировать мысли, планировать работу, пользоваться ИИ и проверять результат.</p>
+
+  <h3>Как может проходить первое занятие</h3>
+  <p>Я закладываю на знакомство и первый опыт примерно полтора-два часа. Вначале важно установить контакт: не читать ребёнку лекцию, а разговаривать с ним, слушать его вопросы и помогать ему самому яснее выразить свои мысли.</p>
+  <ol class="steps">
+    <li><strong>Знакомимся.</strong> Договариваемся, что можно задавать любые вопросы и честно отвечать друг другу. Для меня важно создать доверительную атмосферу.</li>
+    <li><strong>Выясняем, что ему интересно.</strong> Обсуждаем увлечения, людей и проекты, которые его привлекают. Не ограничиваемся ответом «просто нравится», а пробуем понять почему.</li>
+    <li><strong>Учимся формулировать.</strong> Ребёнок объясняет, что именно его заинтересовало, какие качества или идеи он замечает, что хотел бы попробовать сам.</li>
+    <li><strong>Находим возможную задачу.</strong> Из разговора постепенно появляется идея того, что можно создать или исследовать дальше.</li>
+    <li><strong>Определяем следующий шаг.</strong> Ребёнок понимает, куда можно двигаться, а родитель видит не просто рассказ о курсе, а индивидуальный интерес и направление работы.</li>
+  </ol>
+  <div class="note"><strong>Важное замечание после нашей встречи.</strong> Вы справедливо сказали, что подростку важно не только поговорить, но и что-то сделать, увидеть и показать родителям. Поэтому знакомство должно вести к конкретному небольшому результату: например, к сформулированной идее, схеме проекта или первому макету. Разговор — не самоцель, а начало практической работы.</div>
+
+  <h3>Что получает ребёнок и его родители</h3>
+  <p>Ребёнок получает возможность заниматься тем, что действительно его увлекает, и постепенно превращать собственные идеи в реальные проекты. Он не просто повторяет действия по инструкции, а учится самостоятельно ставить задачи и доводить их до результата.</p>
+  <p>Родители видят, что именно заинтересовало ребёнка, над чем он работает, какие решения принимает и что уже получилось. По мере занятий появляется портфолио собственных проектов, а не только перечень пройденных тем.</p>
+  <p>Я рассчитываю на серьёзные и интересные результаты. Подходящий по интересу и готовности работать подросток за время программы может создать проект, которым действительно будет гордиться. Масштаб проекта зависит от его идеи, вовлечённости и времени.</p>
+</section>
+
+<section id="business">
+  <div class="section-no">03 · НАПРАВЛЕНИЕ ВТОРОЕ</div>
+  <h2>Предприниматели: не курс по ИИ, а рабочая система под свои задачи</h2>
+  <p>Мой подход к предпринимателям начинается не с изучения списка нейросетей. Сначала мы разбираемся, как устроена работа человека или компании: какие задачи повторяются, где теряется время, какая информация постоянно нужна и что приходится делать вручную.</p>
+  <p>Затем мы подбираем инструменты и связываем их между собой. В результате получается не набор разрозненных сервисов, а система, которая помогает решать конкретные рабочие задачи.</p>
+  <h3>Как строится такая работа</h3>
+  <ol class="steps">
+    <li><strong>Разбираем работу.</strong> Записываем основные процессы и задачи, определяем, что важно именно этому предпринимателю.</li>
+    <li><strong>Выбираем полезные места для ИИ.</strong> Не пытаемся автоматизировать всё подряд. Начинаем с тех задач, где есть понятная польза.</li>
+    <li><strong>Создаём первые инструменты.</strong> Например, помощника для подготовки материалов, систему сбора информации или обработку входящих обращений.</li>
+    <li><strong>Соединяем инструменты.</strong> Настраиваем передачу информации между ними, чтобы результат одного этапа становился началом следующего.</li>
+    <li><strong>Проверяем и развиваем.</strong> Смотрим, что действительно помогает, исправляем неудобства и постепенно расширяем систему.</li>
+  </ol>
+  <p>Есть два способа работы. Можно заказать готовое решение и пользоваться им, не вникая во все детали. А можно создавать систему вместе: постепенно, понимая, как она устроена и как ей управлять. На встрече вы сказали, что вам ближе второй вариант.</p>
+
+  <h3>Пример — задачи вашего центра</h3>
+  <p>Во время разговора вы обозначили две задачи, на которых такой подход можно показать на практике.</p>
+  <p><strong>Продвижение центра.</strong> Сначала собираем и приводим в порядок информацию о вашем отделении: направления, преподаватели, занятия, события, фотографии, особенности центра. На этой основе готовим материалы для местных площадок, карт, сообществ и социальных сетей. Вы проверяете и утверждаете публикации. Постепенно накапливается понятная база, которую можно использовать снова и снова.</p>
+  <p><strong>Контроль работы маркетинга.</strong> Важно видеть, что подготовлено, где опубликовано, какие обращения пришли и что стоит изменить. Система должна помогать вам понимать происходящее, а не создавать ещё один непрозрачный сервис, которому приходится доверять вслепую.</p>
+  <div class="soft"><strong>Смысл такого сотрудничества:</strong> не заменить вас искусственным интеллектом и не заставить изучать десятки программ. Мы вместе создаём понятные инструменты, которые освобождают время и помогают управлять тем, что сейчас приходится держать в голове.</div>
+</section>
+
+<section id="center">
+  <div class="section-no">04 · ПЕРВАЯ ПРАКТИЧЕСКАЯ ЗАДАЧА</div>
+  <h2>Как сделать центр заметнее для родителей</h2>
+  <p>Вы рассказали, что готовые материалы франшизы не всегда показывают жизнь именно вашего отделения. Вам важно, чтобы родители видели местных преподавателей, реальные занятия, проекты детей и события центра.</p>
+  <p>Вы также отметили сезонность: основной поток обращений приходится на август, сентябрь, октябрь и часть ноября. Поэтому период затишья можно использовать для подготовки материалов и планомерного продвижения к следующему сезону.</p>
+  <h3>Что можно наладить</h3>
+  <ul class="simple-list">
+    <li>Собрать точную информацию о центре и его программах в одном месте.</li>
+    <li>Подготовить живые фотографии, истории и примеры работ детей.</li>
+    <li>Проверить, как центр представлен в поиске, на картах и местных площадках.</li>
+    <li>Составить понятный план публикаций и регулярно готовить материалы.</li>
+    <li>Согласовывать публикации с вами и отслеживать обращения родителей.</li>
+  </ul>
+  <p>Это отдельная задача, которую можно разбирать независимо от образовательной методологии. Начать можно с небольшого процесса и посмотреть, насколько он экономит ваше время и помогает привлекать внимание к центру.</p>
+</section>
+
+<section id="method">
+  <div class="section-no">05 · ВАЖНАЯ ТЕМА НАШЕЙ ВСТРЕЧИ</div>
+  <h2>Как увидеть изменения в ребёнке и понимать работу преподавателя</h2>
+  <p>Этот вопрос мне особенно близок. Я давно разрабатываю методологию, которая помогает смотреть не только на выполненные задания, но и на то, что происходит с ребёнком в процессе обучения.</p>
+  <p>Отдельные элементы этой методологии я отрабатывал в проекте Elif и планировал развивать в «Грамотограде». На встрече я услышал, что похожий вопрос волнует и вас.</p>
+
+  <h3>Что важно видеть</h3>
+  <p>Ребёнок может посещать занятия несколько месяцев, выполнять задания и показывать готовые работы. Но родителю хочется понимать больше: чему он научился, что теперь умеет делать самостоятельно, что ему даётся легко, где возникают трудности и как меняется его интерес.</p>
+  <p>Руководителю важно видеть не только результат ребёнка, но и то, как проходит обучение: что замечает преподаватель, как он помогает детям и что меняется в его собственной работе.</p>
+
+  <h3>Как я предлагаю на это смотреть</h3>
+  <p>В основе моего подхода — последовательность: <strong>наблюдение → гипотеза → проверка в реальной работе → новое наблюдение.</strong></p>
+  <p>Преподаватель фиксирует не общую оценку «хорошо» или «плохо», а конкретные наблюдения: что ребёнок сделал, как действовал, где проявил самостоятельность, что оказалось трудным и какая помощь потребовалась. Со временем такие наблюдения позволяют увидеть изменения, которые не заметны по одному занятию.</p>
+  <p>Это не соревнование детей и не попытка поставить каждому единую оценку. Важно увидеть индивидуальное движение ребёнка и понять, что помогает ему развиваться дальше.</p>
+
+  <h3>Что может получать каждый участник</h3>
+  <p><strong>Ребёнок</strong> — понимание того, что у него уже получается и чему он может научиться дальше.</p>
+  <p><strong>Родитель</strong> — понятную картину изменений, примеры работ и содержательную обратную связь, а не только список пройденных тем.</p>
+  <p><strong>Преподаватель</strong> — историю наблюдений, возможность осмыслить свою работу и увидеть, где стоит попробовать другой подход.</p>
+  <p><strong>Руководитель</strong> — более ясное представление о том, что происходит в группах, какие вопросы требуют внимания и какая поддержка нужна преподавателям.</p>
+
+  <h3>Как здесь может помогать ИИ</h3>
+  <p>Преподаватель может передавать короткие наблюдения, в том числе голосом. ИИ помогает превращать их в упорядоченные записи, находить связи и готовить разные варианты отчётов. Но он не должен самостоятельно решать, насколько хорош ребёнок или преподаватель. Факты проверяет педагог, а профессиональные решения принимает человек.</p>
+  <p>На встрече вы справедливо спросили, как избежать ошибок и путаницы в данных. Это обязательное условие такой системы: информация должна проверяться, а отчёт конкретному родителю должен формироваться только по данным его ребёнка.</p>
+
+  <h3>Здесь есть два возможных пути</h3>
+  <div class="two-paths">
+    <div class="path">
+      <h3>Первый путь — начать с вашего центра</h3>
+      <p>Разобраться, как сейчас устроены наблюдения и обратная связь, что уже работает и чего не хватает. Затем вместе с вами и преподавателями определить, какие наблюдения действительно полезны и как их удобно фиксировать.</p>
     </div>
-  </nav>
+    <div class="path">
+      <h3>Второй путь — обсудить вопрос на уровне сети Cybervan</h3>
+      <p>Есть более широкая идея: рассмотреть развитие подхода к наблюдению за ребёнком и педагогической практике как возможное дополнение к образовательному стандарту сети. Для этого можно было бы предложить руководству отдельный пилот в нескольких группах. Это только перспектива для обсуждения, а не уже принятое решение.</p>
+    </div>
+  </div>
+  <div class="note"><strong>Почему этот вопрос нельзя решить одной программой?</strong><br>Сначала нужно договориться, что именно мы хотим замечать в обучении и что считаем полезным результатом. Только после этого имеет смысл выбирать формы наблюдений и автоматизировать их. Иначе получится ещё одна отчётность, которая отнимает время у преподавателя, но мало помогает детям.</div>
+</section>
 
-  <main class="wrap" id="top">
-    <section class="hero">
-      <div class="hero-content">
-        <div class="eyebrow">После нашей встречи · карта идей и вопросов</div>
-        <h1>От интереса к <span>системе,</span><br>которая работает.</h1>
-        <p class="lead">Мы поговорили о подростках, предпринимателях, искусственном интеллекте и образовании. Здесь я собрал основные мысли, вопросы и варианты продолжения — чтобы можно было спокойно вернуться к каждой теме и посмотреть на неё отдельно.</p>
-        <div class="meta"><span class="pill">Подростки и собственные проекты</span><span class="pill">ИИ для предпринимателей</span><span class="pill">Изменения детей и работа педагогов</span></div>
-        <div class="notice">Это не коммерческое предложение и не перечень уже принятых решений. Это подробное продолжение нашего разговора — с моим видением и вопросами, которые стоит обсудить.</div>
-      </div>
-    </section>
+<section id="other">
+  <div class="section-no">06 · ЕЩЁ ОДНА ИДЕЯ</div>
+  <h2>Мастерская для младших детей</h2>
+  <p>Я коротко рассказывал о мастерской, где дети сначала придумывают и проектируют собственные изделия, делают чертежи, а затем создают их руками из картона, фанеры, деталей и простых механизмов. Мы снимали процесс и показывали готовые работы родителям. Это отдельное направление, которое можно обсуждать самостоятельно, например в формате мастер-классов.</p>
+</section>
 
-    <section id="summary">
-      <div class="head">
-        <div><div class="kicker">Сначала восстановим контекст</div><h2>О чём мы говорили</h2></div>
-        <p>В начале встречи я обозначил три направления своей работы. Два из них мы подробно обсуждали, третье оставили отдельной темой.</p>
-      </div>
-      <div class="grid three">
-        <article class="card soft-coral"><div class="num">НАПРАВЛЕНИЕ 01</div><h3>Подростки</h3><p>Создать образовательную среду, в которой подросток учится формулировать собственные задачи, проектировать решения и использовать ИИ для реализации своих идей.</p></article>
-        <article class="card soft-teal"><div class="num">НАПРАВЛЕНИЕ 02</div><h3>Предприниматели</h3><p>Разобрать реальные процессы бизнеса и собрать взаимосвязанные инструменты, которые помогают решать конкретные задачи, а не просто пользоваться отдельными нейросетями.</p></article>
-        <article class="card soft-lilac"><div class="num">НАПРАВЛЕНИЕ 03</div><h3>Мастерская</h3><p>Практическое пространство для младших детей: придумать, спроектировать и сделать что-то своими руками. Это отдельная история; здесь подробно её не разбираю.</p></article>
-      </div>
-      <div style="margin-top:18px" class="callout">
-        <div class="kicker">Общая идея</div>
-        <h2>Не изучать инструменты ради инструментов. Научиться с их помощью создавать то, что человеку действительно нужно.</h2>
-        <p>И в образовании, и в предпринимательстве я предлагаю начинать с человека, его интереса или задачи. Затем разбираться, какой результат нужен, и только после этого подбирать инструменты и выстраивать систему.</p>
-      </div>
-      <div style="margin-top:16px" class="grid two">
-        <article class="card"><div class="tag">Ценность для семьи</div><h3>Ребёнок становится автором</h3><p>Он не только получает знания и выполняет упражнения. Он учится понимать, чего хочет, ставить задачи, задавать вопросы, доводить идеи до проекта и видеть собственный рост. У родителей появляются конкретные результаты, которые можно обсудить и показать.</p></article>
-        <article class="card"><div class="tag">Ценность для предпринимателя</div><h3>Появляются ясность и управляемость</h3><p>Предприниматель начинает лучше видеть свои процессы, понимает, какие задачи можно передать ИИ, контролирует созданные инструменты и постепенно получает систему, которая помогает не терять контекст и время на постоянное переключение.</p></article>
-      </div>
-    </section>
+<section id="next">
+  <div class="section-no">07 · КАК ПРОДОЛЖИТЬ ОБЩЕНИЕ</div>
+  <h2>Можно спокойно вернуться к любой теме</h2>
+  <p>После встречи мы проверили простой способ обмена мыслями через ChatGPT и электронную почту. Вы можете использовать его, когда появятся вопросы или захочется подробнее разобрать какую-либо идею.</p>
+  <ol class="steps">
+    <li>Откройте ChatGPT и передайте ему этот материал — можно целиком.</li>
+    <li>Обсудите с ним любую тему: задавайте вопросы, просите объяснить непонятное, спорьте и добавляйте свои мысли.</li>
+    <li>Когда захотите поделиться со мной результатом, попросите ChatGPT составить письмо Тагиру с вашими вопросами, замечаниями и идеями.</li>
+    <li>Отдельно попросите его отправить это письмо на подключённую почту. Само по себе обсуждение письмо не отправляет — об этом нужно попросить прямо.</li>
+  </ol>
+  <div class="email-example">
+    <div class="small-heading">Пример просьбы для ChatGPT</div>
+    <p>«Собери мои вопросы и мысли по итогам обсуждения этого материала. Составь письмо Тагиру и отправь его на подключённую электронную почту».</p>
+  </div>
+  <p style="margin-top:24px">Мне важно не торопить вас с решениями. Будет полезно узнать, какая из тем показалась вам самой интересной, с чем вы согласны, а что хотелось бы обсудить иначе.</p>
+</section>
+</main>
 
-    <section id="teenagers">
-      <div class="head">
-        <div><div class="kicker">Направление 01</div><h2>Подростки: от своего интереса — к собственному проекту</h2></div>
-        <p>Это не просто курс по нейросетям и не обучение одной программе. В центре — самостоятельность подростка и способность превращать собственную идею в работающий результат.</p>
-      </div>
-      <div class="card">
-        <h3>Как я вижу образовательный процесс</h3>
-        <div class="flow" style="margin-top:18px">
-          <div class="flow-item"><strong>Найти интерес</strong><p>Что человеку любопытно, кто для него пример, что хочется понять или изменить.</p></div>
-          <div class="flow-item"><strong>Сформулировать цель</strong><p>Перевести смутное «хочу» в понятную задачу, к которой можно двигаться.</p></div>
-          <div class="flow-item"><strong>Спроектировать решение</strong><p>Разобрать задачу на части, нарисовать схему, продумать логику и необходимые инструменты.</p></div>
-          <div class="flow-item"><strong>Создать и проверить</strong><p>Использовать ИИ и другие инструменты, получить результат, испытать его и улучшить.</p></div>
-        </div>
-      </div>
-      <div class="grid two" style="margin-top:14px">
-        <article class="card soft-yellow">
-          <div class="tag">Главный принцип</div><h3>Сначала человек, потом компьютер</h3>
-          <p>В начале важнее не показать очередной сервис, а помочь подростку разобраться в собственных желаниях и научиться формулировать мысли. Поэтому первые этапы могут проходить без телефона и компьютера: разговор, бумага, доска, схемы и совместное проектирование.</p>
-          <p>Когда задача становится понятной, цифровые инструменты получают смысл. ИИ нужен не для того, чтобы думать вместо подростка, а чтобы помогать ему реализовывать собственные решения.</p>
-        </article>
-        <article class="card soft-blue">
-          <div class="tag">Чему учимся по пути</div><h3>Навыки, которые остаются с человеком</h3>
-          <ul class="list">
-            <li>формулировать свои мысли и задавать вопросы;</li>
-            <li>видеть задачу целиком и разбирать её на части;</li>
-            <li>проектировать систему до начала сборки;</li>
-            <li>критически оценивать ответы и результаты ИИ;</li>
-            <li>планировать, проверять гипотезы и исправлять ошибки;</li>
-            <li>общаться, объяснять свою идею и представлять результат;</li>
-            <li>самостоятельно осваивать знания, необходимые для своей задачи.</li>
-          </ul>
-        </article>
-      </div>
-
-      <div style="margin-top:22px">
-        <div class="kicker">Как может проходить первое занятие</div>
-        <h3 style="font-size:27px;margin-top:8px">Пробный урок — не лекция о школе</h3>
-        <p class="muted">В разговоре мы подробно разбирали, что происходит, когда к нам приходит подросток, например, 14 лет, которого привели родители. Моя задача — не рассказать ему о технологиях, а начать разговор о нём самом и постепенно вывести к собственной цели.</p>
-        <div class="timeline">
-          <div class="timeline-item"><h4>1. Знакомство и доверие</h4><p class="small">Договориться о простом формате общения: я задаю вопрос, подросток отвечает и тоже может спрашивать меня. Я честно рассказываю о себе. Важно, чтобы подросток почувствовал, что здесь можно задавать вопросы и не бояться выглядеть нелепо.</p></div>
-          <div class="timeline-item"><h4>2. Найти человека или образ, который ему интересен</h4><p class="small">Это может быть известный человек, блогер, персонаж, член семьи или кто-то из окружения. Важно понять, что именно привлекает подростка, а не просто записать имя.</p></div>
-          <div class="timeline-item"><h4>3. Разобрать качества и интерес</h4><p class="small">Через уточняющие вопросы выяснить, что именно нравится: смелость, изобретательность, умение объяснять, создавать, общаться, добиваться результата или что-то другое. Так подросток тренируется точнее выражать свои мысли.</p></div>
-          <div class="timeline-item"><h4>4. Перевести интерес в собственную цель</h4><p class="small">Не «стать как известный человек», а выбрать качество, навык или задачу, которую сам подросток хотел бы развивать. Цель может измениться — это нормальная часть процесса.</p></div>
-          <div class="timeline-item"><h4>5. Сформулировать следующий шаг</h4><p class="small">Вместе определить, какой небольшой инструмент или проект может помочь двигаться к выбранной цели. Подросток уходит не только с разговором, но с зафиксированной идеей и понятным продолжением.</p></div>
-        </div>
-      </div>
-      <div class="grid two" style="margin-top:20px">
-        <article class="card soft-teal"><h3>Что подросток уносит с первого занятия</h3><ul class="list"><li>понимание, что его интересы здесь важны;</li><li>сформулированную мысль о том, что ему хотелось бы развивать или создать;</li><li>первую цель или направление проекта;</li><li>схему или запись, к которой можно вернуться;</li><li>следующий шаг, который будет обсуждаться на следующей встрече.</li></ul></article>
-        <article class="card"><h3>Что получает родитель</h3><ul class="list"><li>понимание, чем ребёнок заинтересовался;</li><li>не только впечатление от занятия, но и его конкретный итог;</li><li>объяснение, как интерес может превратиться в проект;</li><li>понимание, какие навыки будут развиваться в процессе;</li><li>возможность увидеть дальнейший путь, а не просто список тем курса.</li></ul></article>
-      </div>
-      <div class="card" style="margin-top:14px">
-        <h3>Как выглядит продолжение</h3>
-        <p>На следующих занятиях подросток учится проектировать своё решение: сначала рисует и объясняет, как оно должно работать, затем превращает замысел в техническое задание и использует ИИ для реализации. Он может работать с ИИ голосом, обсуждать варианты, проверять результат, вносить изменения и постепенно создавать собственный инструмент.</p>
-        <p>Между занятиями возможна самостоятельная работа: подросток продолжает диалог с ИИ, выполняет небольшие задания и передаёт наставнику результат. Наставник видит не только готовый файл, но и ход работы, вопросы и затруднения.</p>
-        <p class="muted small">В зависимости от задачи итогом может стать личное приложение, интерактивный учебник, сайт, бот, игра, исследование или другой проект. Форма результата определяется интересом и целью самого подростка.</p>
-      </div>
-      <div class="callout" style="margin-top:18px">
-        <div class="kicker">Что я предлагаю родителям</div>
-        <h2>Не обещание готовой профессии, а опыт создания собственного результата.</h2>
-        <p>Я не обещаю, что после курса каждый подросток станет программистом или дизайнером. Я предлагаю более широкий путь: научиться самостоятельно формулировать задачи, использовать ИИ как рабочий инструмент, создавать проекты и понимать, как воплощать собственные идеи. Моя задача — довести каждого подростка, который включается в этот формат и подходит ему, до собственного интересного проекта, который можно показать, развивать и использовать дальше.</p>
-      </div>
-      <div style="margin-top:18px">
-        <h3>Вопросы, которые мы обсуждали с точки зрения родителя</h3>
-        <div class="question-list">
-          <div class="question">Почему выбрать эту программу, если предложений по ИИ уже много?</div>
-          <div class="question">Что ребёнок реально сделает на первом пробном занятии?</div>
-          <div class="question">Как быстро он перейдёт от разговора к практической работе?</div>
-          <div class="question">Что он будет делать с ИИ, чего не делает на обычном курсе?</div>
-          <div class="question">Как будет выглядеть его собственный проект?</div>
-          <div class="question">Что он сможет показать родителям после занятия и после курса?</div>
-          <div class="question">Как будет устроена самостоятельная работа между встречами?</div>
-          <div class="question">Как наставник будет видеть, что происходит дома?</div>
-          <div class="question">Чем этот подход отличается от изучения языков программирования?</div>
-          <div class="question">Как ИИ помогает развивать мышление, а не делать всё вместо ребёнка?</div>
-          <div class="question">Как мы предотвращаем ситуацию, когда ребёнок просто перекладывает мышление и домашнюю работу на нейросеть?</div>
-        </div>
-      </div>
-      <div class="card soft-lilac" style="margin-top:17px">
-        <div class="tag">Как это может стать совместным направлением</div>
-        <h3>Платная проектная программа для подростков</h3>
-        <p>Если мы увидим, что формат нужен семьям, его можно оформить как отдельную платную программу или небольшую проектную группу внутри образовательного центра. Я отвечаю за содержание, методику и проведение занятий; организационная часть, расписание, коммуникация с семьями и продвижение обсуждаются отдельно — с понятной ролью и выгодой каждой стороны.</p>
-        <p class="small muted">До запуска важно проверить интерес подростков и родителей, согласовать формат и понять, как программа дополняет уже существующие направления центра.</p>
-      </div>
-    </section>
-
-    <section id="business">
-      <div class="head">
-        <div><div class="kicker">Направление 02</div><h2>Предприниматели: не набор сервисов, а рабочая система</h2></div>
-        <p>Я предлагаю не просто научить человека писать запросы нейросети. Мы вместе разбираем его работу и собираем набор взаимосвязанных инструментов под конкретные задачи.</p>
-      </div>
-      <div class="callout">
-        <div class="kicker">Основной принцип</div>
-        <h2>Сначала задача и процессы. Потом — инструменты и автоматизация.</h2>
-        <p>У предпринимателя уже есть работающий бизнес, клиенты, сотрудники, коммуникации и повторяющиеся задачи. Не нужно начинать с изучения всех нейросетей. Нужно понять, что человек хочет улучшить, и подобрать ровно те инструменты, которые помогут это сделать.</p>
-      </div>
-      <div class="flow" style="margin-top:15px">
-        <div class="flow-item"><strong>Разобрать работу</strong><p>Определить цель, задачи и повторяющиеся процессы.</p></div>
-        <div class="flow-item"><strong>Найти точки пользы</strong><p>Понять, где ИИ может помочь: информация, коммуникация, анализ, подготовка материалов.</p></div>
-        <div class="flow-item"><strong>Собрать связку</strong><p>Связать данные, ИИ-инструменты, действия человека и итоговый результат.</p></div>
-        <div class="flow-item"><strong>Проверить и развивать</strong><p>Сначала человек контролирует результат, затем автоматизация расширяется по мере доверия.</p></div>
-      </div>
-      <div class="grid two" style="margin-top:15px">
-        <article class="card soft-yellow"><h3>Вариант «сделайте за меня»</h3><p>Предприниматель описывает задачу, специалист собирает инструмент и поддерживает его. Это может быть быстрее на старте, но владелец не всегда понимает, как устроена система и что можно изменить самостоятельно.</p></article>
-        <article class="card soft-teal"><h3>Вариант «создаём вместе»</h3><p>Мы начинаем с небольшой рабочей системы, постепенно добавляем функции и связываем их между собой. Предприниматель понимает логику, учится управлять инструментами и может осознанно развивать систему дальше.</p></article>
-      </div>
-      <div class="card" style="margin-top:14px">
-        <h3>Что может входить в такую систему</h3>
-        <div class="table-like">
-          <div><strong>Единая информация</strong><p>Материалы о компании, продуктах, услугах, клиентах, правилах и задачах.</p></div>
-          <div><strong>ИИ-помощники</strong><p>Инструменты для анализа, подготовки текстов, поиска, обобщения и работы с информацией.</p></div>
-          <div><strong>Связанные действия</strong><p>Передача данных между сервисами и запуск конкретных рабочих процессов.</p></div>
-          <div><strong>Контроль человека</strong><p>Проверка, редактирование и подтверждение там, где важно решение владельца.</p></div>
-          <div><strong>Результат и отчёт</strong><p>Понятно, что было сделано, какие задачи выполнены и где нужна реакция.</p></div>
-          <div><strong>Постепенное развитие</strong><p>Новые функции добавляются после проверки пользы, а не ради технологической сложности.</p></div>
-        </div>
-        <p class="muted small" style="margin-top:13px">Начать можно с доступных инструментов и без обязательной покупки большого набора подписок. Платные сервисы подключаются тогда, когда понятна задача и есть основания считать затраты оправданными.</p>
-      </div>
-      <div class="footbox">
-        <h3>Что получает предприниматель</h3>
-        <p>Не просто навык пользоваться отдельным чатом, а собранную под его работу систему: он лучше понимает собственные процессы, меньше теряет контекст при переключении между задачами, видит, где ИИ действительно полезен, и сохраняет за собой контроль над решениями.</p>
-      </div>
-      <div class="card soft-lilac" style="margin-top:14px">
-        <div class="tag">Как это может стать совместным направлением</div>
-        <h3>Обучение плюс создание рабочего решения</h3>
-        <p>Формат может включать платную диагностику процессов, практическую программу по созданию персональной системы и отдельную работу по её развитию или сопровождению. Человек платит не за знакомство с инструментами, а за понятный путь от своей задачи к работающему решению. Объём и стоимость определяются после разбора конкретного бизнеса.</p>
-      </div>
-    </section>
-
-    <section id="elena-case">
-      <div class="head">
-        <div><div class="kicker">Пример на конкретной задаче</div><h2>Как эта работа может выглядеть для вашего центра</h2></div>
-        <p>Во время встречи вы сразу обозначили практическую потребность: чтобы родители в Пушкино находили именно ваш центр и видели его реальную жизнь, а продвижение не зависело только от ручной работы.</p>
-      </div>
-      <div class="card soft-coral">
-        <div class="tag">Задача, которую вы обозначили</div>
-        <h3>Когда родитель ищет занятия для ребёнка в Пушкино, он должен легко найти центр, понять его особенности и увидеть, что здесь происходит.</h3>
-        <p>Не только общие материалы франшизы, но и местные преподаватели, ученики, события, проекты, открытые уроки и живые истории.</p>
-      </div>
-      <div class="grid two" style="margin-top:14px">
-        <article class="card">
-          <h3>Что стоит собрать в основу</h3>
-          <ul class="list">
-            <li>точное описание центра и его направлений;</li>
-            <li>программы, возрастные группы и особенности обучения;</li>
-            <li>информация о преподавателях и их опыте;</li>
-            <li>фотографии, видео, проекты и истории учеников;</li>
-            <li>расписание мероприятий, открытых уроков и мастер-классов;</li>
-            <li>ответы на типичные вопросы родителей;</li>
-            <li>локальные особенности отделения в Пушкино.</li>
-          </ul>
-        </article>
-        <article class="card">
-          <h3>Как это может работать</h3>
-          <ul class="list">
-            <li>собираем и актуализируем единую базу информации;</li>
-            <li>на её основе готовим варианты публикаций и ответов;</li>
-            <li>Елена проверяет материалы и утверждает их;</li>
-            <li>подготовленные материалы размещаются на выбранных площадках;</li>
-            <li>отслеживаем обращения, вопросы и результаты;</li>
-            <li>по статистике меняем темы и подход к продвижению.</li>
-          </ul>
-        </article>
-      </div>
-      <div class="card" style="margin-top:14px">
-        <h3>Какие площадки и процессы стоит проверить</h3>
-        <div class="grid three">
-          <div><h4>Поиск и карты</h4><p class="small muted">Карты, справочники, поисковые запросы родителей и корректность информации о центре.</p></div>
-          <div><h4>Местные сообщества</h4><p class="small muted">Родительские сообщества, локальные группы, партнёрства и мероприятия в Пушкино.</p></div>
-          <div><h4>Собственный контент</h4><p class="small muted">Реальные занятия, работы учеников, преподаватели, события и ответы на вопросы семей.</p></div>
-        </div>
-        <p class="muted small" style="margin-top:13px">Цель — не обещать первое место в поиске или поток заявок без проверки. Сначала нужно увидеть исходную ситуацию, выбрать площадки и понять, какие действия действительно приводят родителей.</p>
-      </div>
-      <div class="card soft-yellow" style="margin-top:14px">
-        <h3>Сезонность тоже можно учесть</h3>
-        <p>Вы рассказали, что основной спрос приходится на начало учебного года и осень, а затем наступает более спокойный период до конца января. Это время можно использовать для подготовки материалов, обновления информации о центре, работы с локальными площадками и накопления обратной связи — чтобы к следующему периоду спроса не начинать всё заново.</p>
-      </div>
-      <div class="footbox">
-        <h3>Как можно начать без большой перестройки</h3>
-        <p>Сначала разобрать текущее присутствие центра в интернете и ваш существующий процесс привлечения родителей. Затем выбрать одну-две самые понятные точки улучшения и собрать для них небольшую рабочую связку инструментов. Вы видите, что именно она делает, проверяете материалы и оцениваете результат. Дальше решаете, стоит ли развивать систему.</p>
-      </div>
-      <div style="margin-top:22px">
-        <h3>Вопросы, которые остались по направлению продвижения</h3>
-        <div class="question-list">
-          <div class="question">По каким запросам родители должны находить центр?</div>
-          <div class="question">Какие площадки уже приводят обращения?</div>
-          <div class="question">Что сейчас публикует маркетолог и как Елена оценивает результат?</div>
-          <div class="question">Как сохранить общий стиль и одновременно показывать местную жизнь центра?</div>
-          <div class="question">Какие материалы уже есть и чего не хватает?</div>
-          <div class="question">Как отслеживать не только публикации, но и реальные обращения?</div>
-          <div class="question">Какой процесс можно начать готовить в период сезонного спада?</div>
-          <div class="question">Что Елена хочет контролировать сама, а что готова поручить системе?</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="method">
-      <div class="head">
-        <div><div class="kicker">Отдельная тема, которая нас сблизила</div><h2>Как увидеть изменения ребёнка и развитие педагога</h2></div>
-        <p>В конце встречи мы пришли к вопросу, который для меня не новый. Я давно разрабатываю методологию наблюдения за развитием ребёнка и изменениями в образовательном процессе.</p>
-      </div>
-      <div class="callout">
-        <div class="kicker">Вопрос, который прозвучал с обеих сторон</div>
-        <h2>Что именно изменилось в ребёнке — и на основании чего мы можем это утверждать?</h2>
-        <p>Родителю недостаточно знать, что ребёнок посетил занятия и выполнил задания. Директору недостаточно видеть расписание и отчёт о прохождении программы. Педагогу важно понимать, что происходит с каждым ребёнком и как менять собственную работу.</p>
-      </div>
-      <div class="grid two" style="margin-top:15px">
-        <article class="card soft-teal">
-          <div class="tag">Моя методологическая основа</div><h3>Это не новая идея, придуманная после встречи</h3>
-          <p>Я разрабатывал и отрабатывал эту методологию в образовательном проекте Elif и планировал внедрять её в «Грамотограде». В её основе — не выставление ребёнку единого балла, а накопление наблюдений, формирование педагогических гипотез и проверка того, что действительно происходит в работе.</p>
-          <p>Один из ключевых циклов: <strong>наблюдение → гипотеза → проверка в реальной деятельности → новое наблюдение.</strong></p>
-        </article>
-        <article class="card">
-          <div class="tag">Что важно сохранить</div><h3>Ребёнок — не набор показателей</h3>
-          <p>Нельзя свести развитие к одному числу или к сравнению с другими детьми. Важно видеть индивидуальную траекторию: что ребёнок уже может, что начинает пробовать, где ему требуется поддержка, какие способы действия у него появляются.</p>
-          <p>ИИ может помогать собирать и сопоставлять информацию, но не должен подменять педагога и объявлять окончательную истину о ребёнке.</p>
-        </article>
-      </div>
-      <div style="margin-top:22px">
-        <h3>Как может быть устроено наблюдение за ребёнком</h3>
-        <div class="flow" style="margin-top:16px">
-          <div class="flow-item"><strong>Эпизод</strong><p>Конкретная ситуация на занятии: задача, проект, общение, затруднение или самостоятельное решение.</p></div>
-          <div class="flow-item"><strong>Наблюдение</strong><p>Что сделал ребёнок, как действовал, что сказал, какая помощь потребовалась.</p></div>
-          <div class="flow-item"><strong>Гипотеза</strong><p>Какое изменение или затруднение мы предполагаем и что стоит проверить дальше.</p></div>
-          <div class="flow-item"><strong>Проверка</strong><p>Новая задача или ситуация, в которой можно увидеть, подтвердилось ли предположение.</p></div>
-        </div>
-      </div>
-      <div class="card" style="margin-top:14px">
-        <h3>Что можно постепенно увидеть в истории ребёнка</h3>
-        <div class="table-like">
-          <div><strong>Инициатива</strong><p>Предлагает ли собственные идеи, начинает ли действовать без постоянного внешнего толчка.</p></div>
-          <div><strong>Формулирование</strong><p>Может ли объяснить, что хочет сделать и зачем.</p></div>
-          <div><strong>Самостоятельность</strong><p>Какие части задачи выполняет сам, где просит подсказку и как использует помощь.</p></div>
-          <div><strong>Работа с трудностями</strong><p>Как реагирует на ошибку, ищет ли другие варианты, возвращается ли к задаче.</p></div>
-          <div><strong>Мышление и проектирование</strong><p>Может ли разложить задачу на части, увидеть связи, продумать последовательность.</p></div>
-          <div><strong>Рефлексия</strong><p>Может ли объяснить, что получилось, что было трудно и что он хотел бы изменить.</p></div>
-        </div>
-        <p class="muted small" style="margin-top:13px">Это не готовая шкала оценивания и не список обязательных характеристик для каждого ребёнка. Это возможные области наблюдения, которые нужно соотнести с возрастом, задачей и образовательной программой.</p>
-      </div>
-      <div class="grid two" style="margin-top:14px">
-        <article class="card soft-yellow"><h3>Работа педагога</h3><p>Педагог не просто отмечает, что модуль пройден. Он фиксирует важные эпизоды, замечает изменения, формулирует гипотезы, проверяет их в работе и постепенно лучше понимает, какие условия помогают конкретному ребёнку.</p></article>
-        <article class="card soft-coral"><h3>Работа руководителя</h3><p>Руководитель видит не только отчёт о занятиях, но и накопленную картину: что происходит в группах, какие трудности повторяются, где педагогам нужна поддержка, какие изменения наблюдаются со временем.</p></article>
-      </div>
-      <div class="card" style="margin-top:14px">
-        <h3>Методика должна развиваться вместе с педагогом</h3>
-        <p>Для меня хороший образовательный процесс — не механическое повторение заранее заданных действий. Педагог растёт профессионально, точнее видит детей, пробует новые способы работы и учится понимать, почему в одной ситуации сработало одно решение, а в другой — другое. Наблюдения за детьми помогают развиваться и самому педагогу, а опыт педагогов становится материалом для дальнейшего развития методики.</p>
-        <p class="small muted">Общие образовательные ориентиры и понятные требования важны. Но внутри них должна оставаться возможность видеть конкретного ребёнка, проверять гипотезы и улучшать способы обучения.</p>
-      </div>
-      <div style="margin-top:22px">
-        <h3>Оценка работы преподавателя — не один рейтинг</h3>
-        <p class="muted">Во время встречи Елена разделила два важных аспекта: насколько качественно педагог ведёт обучение с методической точки зрения и насколько хорошо он взаимодействует с конкретными детьми. Для руководителя важны оба.</p>
-        <div class="grid two">
-          <article class="card"><h4>Методическая сторона</h4><p class="small">Как организует занятие, помогает освоить содержание, объясняет, создаёт условия для практики и достижения результата.</p></article>
-          <article class="card"><h4>Педагогическая сторона</h4><p class="small">Как замечает детей, слышит их, вовлекает, поддерживает инициативу, учитывает различия и реагирует на затруднения.</p></article>
-        </div>
-        <p style="margin-top:13px">Критерии не должны появляться из абстрактного рейтинга, созданного ИИ. Сначала руководитель и методист определяют, что именно важно для их образовательной среды. Затем наблюдения помогают увидеть не только текущую картину, но и динамику самого педагога: в чём он развивается, где теряет устойчивость и какая поддержка ему нужна.</p>
-      </div>
-      <div class="card" style="margin-top:14px">
-        <h3>Одна система наблюдений — разные представления результата</h3>
-        <div class="grid three">
-          <div><div class="tag">Ребёнку</div><p class="small">Что получилось, чему научился, что заметил сам и какой следующий шаг выбирает.</p></div>
-          <div><div class="tag">Родителю</div><p class="small">Понятная история индивидуального развития с конкретными примерами и работами.</p></div>
-          <div><div class="tag">Педагогу и руководителю</div><p class="small">Наблюдения, гипотезы, динамика, повторяющиеся трудности и точки профессионального развития.</p></div>
-        </div>
-      </div>
-      <div style="margin-top:22px">
-        <h3>Вопросы, которые важно решить вместе</h3>
-        <div class="question-list">
-          <div class="question">Что именно Елена хочет видеть в развитии каждого ребёнка?</div>
-          <div class="question">Какие наблюдения реально может делать преподаватель на занятии?</div>
-          <div class="question">Как отличить факт наблюдения от личного впечатления?</div>
-          <div class="question">Как учитывать индивидуальные цели и различия детей?</div>
-          <div class="question">Какие критерии важны при оценке работы преподавателя?</div>
-          <div class="question">Как видеть динамику педагога, а не только разовую оценку?</div>
-          <div class="question">Какой отчёт нужен родителю, педагогу, методисту и директору?</div>
-          <div class="question">Как сделать фиксацию простой, чтобы она не отнимала время у преподавателя?</div>
-          <div class="question">Как проверять записи и не передавать ИИ право на окончательные выводы?</div>
-          <div class="question">Как сохранять индивидуальность педагогической работы и одновременно видеть общую картину?</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="paths">
-      <div class="head">
-        <div><div class="kicker">Возможные пути продолжения</div><h2>Две задачи. Два масштаба работы.</h2></div>
-        <p>У нас проявились два практических интереса: привлечение родителей и прозрачность образовательного процесса. Их можно исследовать отдельно, а затем связать.</p>
-      </div>
-      <div class="route">
-        <article class="route-card">
-          <div class="route-no">ПУТЬ 01 · ЗАДАЧА ЦЕНТРА</div>
-          <h3>Начать с продвижения и привлечения учеников</h3>
-          <p>Разобрать текущую ситуацию именно вашего отделения и собрать небольшую систему, которая помогает готовить и согласовывать локальные материалы, поддерживать присутствие в интернете и видеть результат.</p>
-          <ul><li>аудит исходного присутствия и текущих каналов;</li><li>единая база информации о центре;</li><li>процесс подготовки и согласования контента;</li><li>проверка обращений и результатов.</li></ul>
-          <p><strong>Что это даст:</strong> понятный локальный эксперимент с задачей, которую вы сами обозначили на встрече.</p>
-        </article>
-        <article class="route-card recommend">
-          <div class="route-no">ПУТЬ 02 · ОБРАЗОВАТЕЛЬНАЯ МЕТОДОЛОГИЯ</div>
-          <h3>Проработать систему наблюдения за детьми и развития педагогов</h3>
-          <p>Здесь мы выходим на мою уже существующую методологическую разработку. Её можно предметно обсудить на примере вашего центра: определить, что именно важно наблюдать, как преподаватель фиксирует эпизоды и что должны видеть разные участники образовательного процесса.</p>
-          <p><strong>Первый уровень — локальный пилот.</strong> Проверить подход на одной группе или небольшом участке работы центра, не пытаясь сразу менять всё.</p>
-          <p><strong>Второй уровень — разговор с руководством Cybervan.</strong> Если подход окажется интересным и будет подтверждён на практике, можно подготовить его как предложение для сетевого пилота: обсудить с руководством возможность нового стандарта наблюдения за развитием детей и профессионального развития педагогов.</p>
-          <p><strong>Что это даст:</strong> возможность рассматривать не только локальный инструмент для одного центра, но и потенциальную модель, которую можно развивать на уровне всей образовательной сети.</p>
-          <p><strong>Как может строиться работа:</strong> методологическая проработка, пилот в выбранных группах, обучение педагогов, анализ результатов и подготовка предложения по дальнейшему внедрению. Это уже отдельный проект, который имеет смысл обсуждать с руководством сети, а не возлагать на одного собственника центра.</p>
-        </article>
-      </div>
-      <div class="footbox">
-        <h3>Почему здесь важно не торопиться</h3>
-        <p>Система наблюдения и развития педагогов требует не только программного инструмента. Нужны ясные критерии, методологическая работа, обсуждение с преподавателями, проверка на реальных занятиях и понимание, какую пользу получает ребёнок, родитель и руководитель. Поэтому разумнее сначала точно определить задачу и способ пилотирования, а не начинать с большой технической разработки.</p>
-        <p>Елене не нужно в одиночку брать на себя всю эту работу. Её профессиональный взгляд особенно важен на этапе определения реальных потребностей центра и проверки того, насколько предложенная модель применима в повседневной работе.</p>
-      </div>
-      <div class="card" style="margin-top:14px">
-        <h3>Что мне важно понять от вас</h3>
-        <div class="question-list">
-          <div class="question">Какая из двух задач сейчас ощущается более актуальной — маркетинг или образовательная система?</div>
-          <div class="question">Хотелось бы сначала проверить методологию на уровне одного центра?</div>
-          <div class="question">Есть ли смысл обсуждать эту тему с руководством Cybervan как возможный пилот?</div>
-          <div class="question">Какие данные и наблюдения уже собираются и что из этого можно использовать?</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="head">
-        <div><div class="kicker">Как продолжить разговор</div><h2>Мы уже проверили канал связи</h2></div>
-        <p>В конце встречи мы подключили ChatGPT к почтовому процессу и отправили тестовое письмо. Письмо дошло — значит, базовый способ обмена вопросами и материалами проверен.</p>
-      </div>
-      <div class="grid two">
-        <article class="card soft-teal">
-          <div class="num">ШАГ 01</div><h3>Обсудить этот материал с ChatGPT</h3>
-          <p>Можно передать ChatGPT текст этой страницы и продолжить разговор по любому разделу: попросить объяснить, задать уточняющие вопросы, сформулировать сомнения или предложить свои варианты.</p>
-          <p>Не нужно заранее готовить правильный ответ. Лучше записывать то, что действительно кажется важным, непонятным или спорным.</p>
-        </article>
-        <article class="card soft-yellow">
-          <div class="num">ШАГ 02</div><h3>Отправить мне собранные мысли</h3>
-          <p>Когда вопросов и замечаний накопится достаточно, попросите ChatGPT собрать их в письмо для Тагира и отправить через подключённую почту. В письме могут быть вопросы, возражения, идеи и ваше видение дальнейшей работы.</p>
-          <p>Важно: отправку нужно прямо поручить ChatGPT. Само обсуждение в чате письмо мне не отправит.</p>
-        </article>
-      </div>
-      <div style="margin-top:15px">
-        <h3>Фраза, которую можно использовать</h3>
-        <div class="prompt" id="mailPrompt">Подготовь письмо Тагиру по итогам нашего обсуждения. Собери мои вопросы, замечания, сомнения, идеи и предложения. Не сглаживай разногласия и не додумывай за меня. Сначала покажи мне итоговый текст письма. После моего подтверждения отправь его на подключённую почту Тагира.</div>
-        <button class="button" type="button" id="copyPrompt">Скопировать текст</button>
-      </div>
-      <div class="footbox">
-        <h3>Что будет дальше</h3>
-        <p>Я получу ваше письмо, отдельно разберу вопросы и мысли, а затем продолжу работу с ChatGPT: соберу ответы, варианты и возможные решения. Так мы сможем двигаться не от общего впечатления, а от конкретных вопросов, которые появятся у вас после знакомства с материалом.</p>
-        <p><strong>Спасибо за разговор.</strong> Для меня особенно ценно, что мы вышли на тему, в которой пересекаются практический опыт вашего центра и моя методологическая работа.</p>
-      </div>
-    </section>
-
-    <footer class="footer"><span>TAGIR ThinkTech · Материалы по итогам встречи</span><span>Рабочая карта идей и вопросов · Не является согласованным планом работ</span></footer>
-  </main>
-  <script>
-    const copyButton = document.getElementById('copyPrompt');
-    copyButton?.addEventListener('click', async () => {
-      const text = document.getElementById('mailPrompt')?.innerText || '';
-      try {
-        await navigator.clipboard.writeText(text);
-        copyButton.textContent = 'Скопировано';
-      } catch (error) {
-        copyButton.textContent = 'Выделите текст и скопируйте вручную';
-      }
-    });
-  </script>
+<footer>
+  <div class="footer-title">Спасибо за содержательный разговор.</div>
+  <p class="muted">Тагир · TAGIR ThinkTech</p>
+</footer>
+</div>
 </body>
 </html>
